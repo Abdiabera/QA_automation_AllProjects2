@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-07-01T20:41:48 EDT" name="Default suite" finished-at="2025-07-01T20:41:48 EDT" duration-ms="80">
+    <groups>
+    </groups>
+    <test started-at="2025-07-01T20:41:48 EDT" name="Default test" finished-at="2025-07-01T20:41:48 EDT" duration-ms="80">
+      <class name="AssertionTestCOmpare">
+        <test-method signature="compare()[pri:0, instance:AssertionTestCOmpare@69b2283a]" started-at="2025-07-01T20:41:48 EDT" name="compare" finished-at="2025-07-01T20:41:48 EDT" duration-ms="13" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- compare -->
+      </class> <!-- AssertionTestCOmpare -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
